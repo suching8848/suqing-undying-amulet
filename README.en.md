@@ -2,6 +2,16 @@
 
 [简体中文](README.md) · [English](README.en.md)
 
+## B42.23.0 · 2026-12-15
+
+[3843423780 · 0.4.2+b42.23.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3843423780) · [SHA-256](publishing/42.23.0-3843423780.json)
+
+Adds a 42.23.0 branch with the existing Mod IDs and keeps previous builds. Includes 0.4.2 equipment detection for the simple edition. Choose one recipe variant.Version selection, Lua and configuration were checked offline. In-game checks are pending.
+
+The [branch manifest](publishing/branches-42.23.0.json) lists Workshop file hashes. Install the complete release from the original Workshop page linked above. Some assets and compiled files are distributed in the Workshop package only.
+
+---
+
 0.4.1 · Project Zomboid B42.22.2 · Single player
 
 Wear the pendant invisibly in its own slot or right-click it to hang it on the backpack you are wearing. Right-clicking a stack mounts one charged amulet. Mounting and removing show a progress bar and commit at completion. Walking, running, or changing backpacks cancels the action. The amulet stays with that backpack. Wearing the same bag again restores its activation.

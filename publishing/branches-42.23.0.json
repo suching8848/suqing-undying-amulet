@@ -1,0 +1,316 @@
+{
+  "SuQingUndyingAmulet": {
+    "folder": "Contents/mods/SuQingUndyingAmulet/42.23",
+    "files": {
+      "icon-v020.png": {
+        "sha256": "fe912f55e96ec8eed61b04199b96c185b4e55505be79dd199648d5d6b6206dcb",
+        "bytes": 16481
+      },
+      "mod.info": {
+        "sha256": "c29dd09fac5115bae36c721dc5d0bd93fb3e4ea81281edefe1bd0339a0928fda",
+        "bytes": 499
+      },
+      "poster.png": {
+        "sha256": "5ac902535ba5c867e848b70821feffa6fe293d88a974a78cc75d4b9d26ceb7ef",
+        "bytes": 561349
+      },
+      "media/fileGuidTable.xml": {
+        "sha256": "b40dfd239049f4b5adbd7ae86edc6cf6e2ef08a2bb114ca6083b20247a2e3f92",
+        "bytes": 228
+      },
+      "media/registries.lua": {
+        "sha256": "e4734ba6f4b3df1d5b951f12fa74cf16228909c6cbb033a9f49b07a2600b49f4",
+        "bytes": 164
+      },
+      "media/scripts/SuQingUndyingAmulet_Items.txt": {
+        "sha256": "285c49ac7fc4ab248fc1434cb08b46917c1ea59b08cd5984484fbdf4fc5d52b2",
+        "bytes": 849
+      },
+      "media/scripts/SuQingUndyingAmulet_Models.txt": {
+        "sha256": "e3edd7c43998e2e10eaad23a46748a20fc2fc09d37a08f09cc18be6d1dd2c023",
+        "bytes": 2407
+      },
+      "media/scripts/SuQingUndyingAmulet_Recipes.txt": {
+        "sha256": "b3d2ec3940cbfeb0d04188499b08e174f11af4c0841aafe01a1b3509ed3a2c60",
+        "bytes": 810
+      },
+      "media/textures/Item_SQUA_BrokenUndyingAmuletV2.png": {
+        "sha256": "779974f8864e7cec25cfdb44bd27cd46d6a52fb56658894205653f0dd09d87e5",
+        "bytes": 493
+      },
+      "media/textures/Item_SQUA_UndyingAmuletV2.png": {
+        "sha256": "8bea2e93de1ac1e505abaecde9bb7476656b218e4e99965d599ee3e90e274d1e",
+        "bytes": 1919
+      },
+      "media/textures/SuQingUndyingAmulet/Amulet_Material.png": {
+        "sha256": "071e423c312f164b431f8514db6f16cc35e2c7e4fa068bf3ec190de4a05d9231",
+        "bytes": 290
+      },
+      "media/models_X/Static/SuQingUndyingAmulet/AmuletBrokenWorld.x": {
+        "sha256": "a8132108226d4fda4fb64b2383f33b6cff14bc057dafab315c301a2769271dc3",
+        "bytes": 52025
+      },
+      "media/models_X/Static/SuQingUndyingAmulet/AmuletMounted.x": {
+        "sha256": "354ac4741d03c883ad4a0d6862e1dca94af54fd648161776f4a7281202d1b214",
+        "bytes": 59966
+      },
+      "media/models_X/Static/SuQingUndyingAmulet/AmuletMountedBigHiking.x": {
+        "sha256": "2de04edad75bf38ee2d7ff5598213cc9761d0eca4e98a0f408648e255e112d42",
+        "bytes": 59963
+      },
+      "media/models_X/Static/SuQingUndyingAmulet/AmuletMountedBigHikingFemale.x": {
+        "sha256": "b8aac578a0647eacb228c2501fc803127a0c08408aec384078f0edad6da14a1b",
+        "bytes": 59969
+      },
+      "media/models_X/Static/SuQingUndyingAmulet/AmuletMountedHiking.x": {
+        "sha256": "09a077f37c727e25f885748c50c1f8af828ff04cfbb2a92c14323f5e4f34721e",
+        "bytes": 59975
+      },
+      "media/models_X/Static/SuQingUndyingAmulet/AmuletMountedHikingFemale.x": {
+        "sha256": "a84b7eda3838e4fb258a4477559e5325d54adb8e97f4e250f6089d484f1e7e3d",
+        "bytes": 59984
+      },
+      "media/models_X/Static/SuQingUndyingAmulet/AmuletMountedMilitary.x": {
+        "sha256": "a075ee0fc44519ef36f002d81cc89489091beb7ae13b19d5358577ea495c21c2",
+        "bytes": 59941
+      },
+      "media/models_X/Static/SuQingUndyingAmulet/AmuletMountedMilitaryFemale.x": {
+        "sha256": "54a684346677253e087e304d42aafdb87989265ef9f6533494569178616f75e0",
+        "bytes": 59947
+      },
+      "media/models_X/Static/SuQingUndyingAmulet/AmuletMountedSmall.x": {
+        "sha256": "a0732091d86886024af9865e1804ddb4cb513785c435c3896714845d292502b5",
+        "bytes": 59915
+      },
+      "media/models_X/Static/SuQingUndyingAmulet/AmuletMountedSmallFemale.x": {
+        "sha256": "1840ccd3356a8964fc72cf62ef87d01db0fc7a43fc08e8a66dc7fe51e46f2ccc",
+        "bytes": 59915
+      },
+      "media/models_X/Static/SuQingUndyingAmulet/AmuletWorld.x": {
+        "sha256": "1078bbadb30b6ababca269ec41525b408e3fc7f253a0960586b587876368e7e1",
+        "bytes": 59331
+      },
+      "media/lua/shared/SuQingUndyingAmulet/EquipmentLocations.lua": {
+        "sha256": "10952a2cc74cf04b9583d65518aa8560d5eee85c9cb68081fb1b715cbbf180e9",
+        "bytes": 616
+      },
+      "media/lua/shared/Translate/CN/ContextMenu.json": {
+        "sha256": "dd4bc87c38306b9653908fee4961331bd6c4208ec0caa51e8e398cd81a6277a4",
+        "bytes": 250
+      },
+      "media/lua/shared/Translate/CN/IG_UI.json": {
+        "sha256": "89879d40ed6d8ba0e6c99a58d97194f3bc6d129c886f19bf0035e90e0a6877c2",
+        "bytes": 332
+      },
+      "media/lua/shared/Translate/CN/ItemName.json": {
+        "sha256": "1253500e0d14a1c52bbe4f15295472fa082fb6e0d68d6dbc5662e803ab0f7417",
+        "bytes": 141
+      },
+      "media/lua/shared/Translate/CN/Recipes.json": {
+        "sha256": "90d325a4010ecd0d2ce5d841ddb2739a6e7b5f433f91be7814b46b88f036b39d",
+        "bytes": 63
+      },
+      "media/lua/shared/Translate/CN/Tooltip.json": {
+        "sha256": "603117203b1839b4211c186f014df49d945fee6c21d052836feb1096c537253e",
+        "bytes": 187
+      },
+      "media/lua/shared/Translate/EN/ContextMenu.json": {
+        "sha256": "8ba93bf926c90c8e1de879ce123a5cc7c992e894c6f7cc12ce81a8e6c6505994",
+        "bytes": 254
+      },
+      "media/lua/shared/Translate/EN/IG_UI.json": {
+        "sha256": "440b82d3d9ce3e2c53b3b18d05bbf6c2072fe5763754aa33df05081d3ed4dccc",
+        "bytes": 345
+      },
+      "media/lua/shared/Translate/EN/ItemName.json": {
+        "sha256": "0ca4dd0a5700792a2edac55d4532bdf6ddd1710ef8fc15b89dbe4db353179071",
+        "bytes": 147
+      },
+      "media/lua/shared/Translate/EN/Recipes.json": {
+        "sha256": "360ad6a7075b06aea894c6ba19b33284734cabe43a52ecf11d989d3f7aaccea3",
+        "bytes": 65
+      },
+      "media/lua/shared/Translate/EN/Tooltip.json": {
+        "sha256": "a446c3429b10427c8a7d2a3b52acd54ec569688c27f0d150ed0812cf2ae7a417",
+        "bytes": 193
+      },
+      "media/lua/server/SuQingUndyingAmulet/Loot.lua": {
+        "sha256": "30e38c12081894555664f38071a89416110fe3beb17ad60ebcdfcce8c0f3f5f2",
+        "bytes": 1390
+      },
+      "media/lua/client/SuQingUndyingAmulet/BackpackAmuletAction.lua": {
+        "sha256": "8384854bef19038e1b41d42564edba8b7afd1d8aff46253ed80c68c7bfd7957e",
+        "bytes": 2684
+      },
+      "media/lua/client/SuQingUndyingAmulet/Equipment.lua": {
+        "sha256": "9475ade7006358e50998ddeb7a1a2223b7eead07d1d955f5154f70c5db84f679",
+        "bytes": 11872
+      },
+      "media/lua/client/SuQingUndyingAmulet/Rescue.lua": {
+        "sha256": "a27ed65cbc4d1dd8d50fe6b8dd178ac7de45f7409e16a029936af08ccb1da70e",
+        "bytes": 11321
+      },
+      "media/clothing/clothingItems/SQUA_UndyingAmulet.xml": {
+        "sha256": "aa16a599964f07e6aecc9980b8bbb64736267f3af92656d53f0f03cf5d1584eb",
+        "bytes": 407
+      }
+    }
+  },
+  "SuQingUndyingAmuletSimple": {
+    "folder": "Contents/mods/SuQingUndyingAmuletSimple/42.23",
+    "files": {
+      "icon-v020.png": {
+        "sha256": "fe912f55e96ec8eed61b04199b96c185b4e55505be79dd199648d5d6b6206dcb",
+        "bytes": 16481
+      },
+      "mod.info": {
+        "sha256": "23eb8690f21c5d437d7cd0123fbaec00673e12a4cd4a163b7523e17c6104bd2e",
+        "bytes": 497
+      },
+      "poster.png": {
+        "sha256": "5ac902535ba5c867e848b70821feffa6fe293d88a974a78cc75d4b9d26ceb7ef",
+        "bytes": 561349
+      },
+      "media/fileGuidTable.xml": {
+        "sha256": "b40dfd239049f4b5adbd7ae86edc6cf6e2ef08a2bb114ca6083b20247a2e3f92",
+        "bytes": 228
+      },
+      "media/registries.lua": {
+        "sha256": "e4734ba6f4b3df1d5b951f12fa74cf16228909c6cbb033a9f49b07a2600b49f4",
+        "bytes": 164
+      },
+      "media/scripts/SuQingUndyingAmulet_Items.txt": {
+        "sha256": "285c49ac7fc4ab248fc1434cb08b46917c1ea59b08cd5984484fbdf4fc5d52b2",
+        "bytes": 849
+      },
+      "media/scripts/SuQingUndyingAmulet_Models.txt": {
+        "sha256": "e3edd7c43998e2e10eaad23a46748a20fc2fc09d37a08f09cc18be6d1dd2c023",
+        "bytes": 2407
+      },
+      "media/scripts/SuQingUndyingAmulet_Recipes.txt": {
+        "sha256": "73241b7c1c5660ff1651c72c8f3b57f0b1d615ffb2d7cb756a62cedc5b1847d2",
+        "bytes": 384
+      },
+      "media/textures/Item_SQUA_BrokenUndyingAmuletV2.png": {
+        "sha256": "779974f8864e7cec25cfdb44bd27cd46d6a52fb56658894205653f0dd09d87e5",
+        "bytes": 493
+      },
+      "media/textures/Item_SQUA_UndyingAmuletV2.png": {
+        "sha256": "8bea2e93de1ac1e505abaecde9bb7476656b218e4e99965d599ee3e90e274d1e",
+        "bytes": 1919
+      },
+      "media/textures/SuQingUndyingAmulet/Amulet_Material.png": {
+        "sha256": "071e423c312f164b431f8514db6f16cc35e2c7e4fa068bf3ec190de4a05d9231",
+        "bytes": 290
+      },
+      "media/models_X/Static/SuQingUndyingAmulet/AmuletBrokenWorld.x": {
+        "sha256": "a8132108226d4fda4fb64b2383f33b6cff14bc057dafab315c301a2769271dc3",
+        "bytes": 52025
+      },
+      "media/models_X/Static/SuQingUndyingAmulet/AmuletMounted.x": {
+        "sha256": "354ac4741d03c883ad4a0d6862e1dca94af54fd648161776f4a7281202d1b214",
+        "bytes": 59966
+      },
+      "media/models_X/Static/SuQingUndyingAmulet/AmuletMountedBigHiking.x": {
+        "sha256": "2de04edad75bf38ee2d7ff5598213cc9761d0eca4e98a0f408648e255e112d42",
+        "bytes": 59963
+      },
+      "media/models_X/Static/SuQingUndyingAmulet/AmuletMountedBigHikingFemale.x": {
+        "sha256": "b8aac578a0647eacb228c2501fc803127a0c08408aec384078f0edad6da14a1b",
+        "bytes": 59969
+      },
+      "media/models_X/Static/SuQingUndyingAmulet/AmuletMountedHiking.x": {
+        "sha256": "09a077f37c727e25f885748c50c1f8af828ff04cfbb2a92c14323f5e4f34721e",
+        "bytes": 59975
+      },
+      "media/models_X/Static/SuQingUndyingAmulet/AmuletMountedHikingFemale.x": {
+        "sha256": "a84b7eda3838e4fb258a4477559e5325d54adb8e97f4e250f6089d484f1e7e3d",
+        "bytes": 59984
+      },
+      "media/models_X/Static/SuQingUndyingAmulet/AmuletMountedMilitary.x": {
+        "sha256": "a075ee0fc44519ef36f002d81cc89489091beb7ae13b19d5358577ea495c21c2",
+        "bytes": 59941
+      },
+      "media/models_X/Static/SuQingUndyingAmulet/AmuletMountedMilitaryFemale.x": {
+        "sha256": "54a684346677253e087e304d42aafdb87989265ef9f6533494569178616f75e0",
+        "bytes": 59947
+      },
+      "media/models_X/Static/SuQingUndyingAmulet/AmuletMountedSmall.x": {
+        "sha256": "a0732091d86886024af9865e1804ddb4cb513785c435c3896714845d292502b5",
+        "bytes": 59915
+      },
+      "media/models_X/Static/SuQingUndyingAmulet/AmuletMountedSmallFemale.x": {
+        "sha256": "1840ccd3356a8964fc72cf62ef87d01db0fc7a43fc08e8a66dc7fe51e46f2ccc",
+        "bytes": 59915
+      },
+      "media/models_X/Static/SuQingUndyingAmulet/AmuletWorld.x": {
+        "sha256": "1078bbadb30b6ababca269ec41525b408e3fc7f253a0960586b587876368e7e1",
+        "bytes": 59331
+      },
+      "media/lua/shared/SuQingUndyingAmulet/EquipmentLocations.lua": {
+        "sha256": "10952a2cc74cf04b9583d65518aa8560d5eee85c9cb68081fb1b715cbbf180e9",
+        "bytes": 616
+      },
+      "media/lua/shared/Translate/CN/ContextMenu.json": {
+        "sha256": "dd4bc87c38306b9653908fee4961331bd6c4208ec0caa51e8e398cd81a6277a4",
+        "bytes": 250
+      },
+      "media/lua/shared/Translate/CN/IG_UI.json": {
+        "sha256": "89879d40ed6d8ba0e6c99a58d97194f3bc6d129c886f19bf0035e90e0a6877c2",
+        "bytes": 332
+      },
+      "media/lua/shared/Translate/CN/ItemName.json": {
+        "sha256": "1253500e0d14a1c52bbe4f15295472fa082fb6e0d68d6dbc5662e803ab0f7417",
+        "bytes": 141
+      },
+      "media/lua/shared/Translate/CN/Recipes.json": {
+        "sha256": "90d325a4010ecd0d2ce5d841ddb2739a6e7b5f433f91be7814b46b88f036b39d",
+        "bytes": 63
+      },
+      "media/lua/shared/Translate/CN/Tooltip.json": {
+        "sha256": "603117203b1839b4211c186f014df49d945fee6c21d052836feb1096c537253e",
+        "bytes": 187
+      },
+      "media/lua/shared/Translate/EN/ContextMenu.json": {
+        "sha256": "8ba93bf926c90c8e1de879ce123a5cc7c992e894c6f7cc12ce81a8e6c6505994",
+        "bytes": 254
+      },
+      "media/lua/shared/Translate/EN/IG_UI.json": {
+        "sha256": "440b82d3d9ce3e2c53b3b18d05bbf6c2072fe5763754aa33df05081d3ed4dccc",
+        "bytes": 345
+      },
+      "media/lua/shared/Translate/EN/ItemName.json": {
+        "sha256": "0ca4dd0a5700792a2edac55d4532bdf6ddd1710ef8fc15b89dbe4db353179071",
+        "bytes": 147
+      },
+      "media/lua/shared/Translate/EN/Recipes.json": {
+        "sha256": "360ad6a7075b06aea894c6ba19b33284734cabe43a52ecf11d989d3f7aaccea3",
+        "bytes": 65
+      },
+      "media/lua/shared/Translate/EN/Tooltip.json": {
+        "sha256": "a446c3429b10427c8a7d2a3b52acd54ec569688c27f0d150ed0812cf2ae7a417",
+        "bytes": 193
+      },
+      "media/lua/server/SuQingUndyingAmulet/Loot.lua": {
+        "sha256": "30e38c12081894555664f38071a89416110fe3beb17ad60ebcdfcce8c0f3f5f2",
+        "bytes": 1390
+      },
+      "media/lua/client/SuQingUndyingAmulet/BackpackAmuletAction.lua": {
+        "sha256": "8384854bef19038e1b41d42564edba8b7afd1d8aff46253ed80c68c7bfd7957e",
+        "bytes": 2684
+      },
+      "media/lua/client/SuQingUndyingAmulet/Equipment.lua": {
+        "sha256": "30c9e8e0a43f7e272b6f8c5000f00e0e2da3b922ab18b73910354a91ba6d1ec5",
+        "bytes": 12251
+      },
+      "media/lua/client/SuQingUndyingAmulet/Rescue.lua": {
+        "sha256": "a27ed65cbc4d1dd8d50fe6b8dd178ac7de45f7409e16a029936af08ccb1da70e",
+        "bytes": 11321
+      },
+      "media/clothing/clothingItems/SQUA_UndyingAmulet.xml": {
+        "sha256": "aa16a599964f07e6aecc9980b8bbb64736267f3af92656d53f0f03cf5d1584eb",
+        "bytes": 407
+      }
+    }
+  }
+}
